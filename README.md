@@ -6,27 +6,27 @@
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## Mục lục
+## Table of Contents
 
-- [Mô tả](#-mô-tả)
-- [Tech stack](#-tech-stack)
-- [Tính năng](#-tính-năng)
-- [Cài đặt](#-cài-đặt)
-- [Sử dụng](#-sử-dụng)
-- [Cấu trúc thư mục](#-cấu-trúc-thư-mục)
-- [Nhóm phát triển](#-nhóm-phát-triển)
+- [Description](#-description)
+- [Tech Stack](#-tech-stack)
+- [Features](#-features)
+- [Setup](#-setup)
+- [Usage](#-usage)
+- [Project Structure](#-project-structure)
+- [Development Team](#-development-team)
 
-## Mô tả
+## Description
 
-**BitTweet** là ứng dụng Android đặt đồ uống được xây dựng bằng Java và Firebase, cung cấp trải nghiệm mua hàng hiện đại với giao diện trực quan, quản lý đơn hàng và hỗ trợ thanh toán linh hoạt.
+**BitTweet** is an Android beverage ordering application built with Java and Firebase. It provides a modern shopping experience with an intuitive interface, order management, and flexible payment options.
 
-Ứng dụng cho phép người dùng đăng ký tài khoản, duyệt sản phẩm, thêm vào giỏ hàng, thanh toán và theo dõi đơn hàng. Ngoài ra, hệ thống còn hỗ trợ nhân viên/quản trị viên quản lý sản phẩm, khách hàng và đơn hàng thông qua Firebase.
+The application allows users to register accounts, browse products, add items to their cart, complete payments, and track orders. It also supports staff and administrators in managing products, customers, and orders through Firebase.
 
-Đây là dự án nhóm được phát triển bởi 3 thành viên.
+This group project was developed by three members.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge)](https://appetize.io/app/b_pastiojddv2nxmfuob2rfjyfum)
 
-## Tech stack
+## Tech Stack
 
 - Java
 - Android SDK
@@ -39,19 +39,19 @@
 - ZXing
 - Gradle
 
-## Tính năng
+## Features
 
-- Đăng nhập, đăng ký và khôi phục mật khẩu
-- Hiển thị danh sách đồ uống và chi tiết sản phẩm
-- Thêm sản phẩm vào giỏ hàng và quản lý số lượng
-- Thanh toán bằng tiền mặt hoặc thẻ
-- Tạo và lưu mã QR cho giao dịch
-- Xem lịch sử đơn hàng
-- Quản lý sản phẩm, khách hàng và đơn hàng cho nhân viên/quản trị viên
-- Tải và hiển thị ảnh sản phẩm từ Firebase Storage
-- Đồng bộ dữ liệu người dùng và đơn hàng bằng Firebase Firestore
+- Login, registration, and password recovery
+- Browse beverage listings and product details
+- Add products to the cart and manage quantities
+- Pay by cash or card
+- Generate and save QR codes for transactions
+- View order history
+- Manage products, customers, and orders for staff and administrators
+- Load and display product images from Firebase Storage
+- Synchronize user and order data with Firebase Firestore
 
-## Cài đặt
+## Setup
 
 ### 1. Clone repository
 
@@ -60,25 +60,25 @@ git clone https://github.com/katoridao/BitTweet.git
 cd BitTweet
 ```
 
-### 2. Cấu hình Firebase
+### 2. Configure Firebase
 
-1. Tạo project mới trên Firebase Console
-2. Bật:
+1. Create a new project in the Firebase Console
+2. Enable:
    - Authentication
    - Firestore Database
    - Firebase Storage
-3. Tải file `google-services.json`
-4. Đặt file vào thư mục:
+3. Download the `google-services.json` file
+4. Place the file in:
 
 ```text
 app/google-services.json
 ```
 
-### 3. Chạy project
+### 3. Run the project
 
-1. Mở project bằng Android Studio
+1. Open the project in Android Studio
 2. Sync Gradle
-3. Chạy ứng dụng trên emulator hoặc thiết bị thật
+3. Run the application on an emulator or physical device
 
 ### 4. Build APK
 
@@ -86,22 +86,22 @@ app/google-services.json
 ./gradlew assembleDebug
 ```
 
-Trên Windows:
+On Windows:
 
 ```bash
 gradlew.bat assembleDebug
 ```
 
-## Sử dụng
+## Usage
 
-1. Mở ứng dụng và đăng nhập hoặc đăng ký tài khoản
-2. Duyệt danh sách đồ uống và xem thông tin chi tiết
-3. Thêm sản phẩm vào giỏ hàng
-4. Chọn phương thức thanh toán phù hợp
-5. Theo dõi lịch sử đơn hàng
-6. Nhân viên/quản trị viên có thể quản lý sản phẩm và đơn hàng trong hệ thống
+1. Open the application and log in or register an account
+2. Browse the beverage catalog and view product details
+3. Add products to the cart
+4. Choose a suitable payment method
+5. Track your order history
+6. Staff and administrators can manage products and orders in the system
 
-## Cấu trúc thư mục
+## Project Structure
 
 ```text
 BitTweet/
@@ -132,7 +132,7 @@ BitTweet/
 └── README.md
 ```
 
-## Nhóm phát triển
+## Development Team
 
 ### Đào Hoàng Anh
 
